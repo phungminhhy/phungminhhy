@@ -1,16 +1,17 @@
-## Hi there 👋
+## Phùng Minh Hy
 
-<!--
-**phungminhhy/phungminhhy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Tác giả DEBET nổi tiếng với khả năng lãnh đạo xuất sắc và tầm nhìn đúng đắn Nhờ nỗ lực không ngừng nghỉ, anh đã đưa nhà cái vươn lên vị trí top 1 Châu Á
 
-Here are some ideas to get you started:
+- Địa chỉ: 111/33A Lạc Long Quân, Phường 3, Quận 11, Thành phố Hồ Chí Minh, Việt Nam
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- SĐT: 0368830503
+
+- Website: https://debet1.gb.net/tac-gia-debet/
+
+https://www.youtube.com/channel/UC3xH75FufHvBNkf1m7V5EIA
+
+https://www.twitch.tv/phungminhhy
+
+https://www.deviantart.com/phungminhhy
+
+https://www.goodreads.com/user/show/198373348-phung-minh-hy
